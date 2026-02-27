@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+keras
+flask
+streamlit
+requests
+beautifulsoup4
+pytest
